@@ -1,0 +1,62 @@
+{
+  "short": {
+    "title": "The 68-95-99.7 rule",
+    "series": "Statistics in 45 seconds",
+    "code": "STAT 101",
+    "accent": "#c2410c",
+    "source": {
+      "name": "OpenStax Introductory Statistics 2e",
+      "license": "CC BY 4.0"
+    },
+    "beats": [
+      {
+        "kind": "hook",
+        "seconds": 6,
+        "heading": "Most of statistics is one picture",
+        "line": "A normal curve, three bands, and three numbers."
+      },
+      {
+        "kind": "point",
+        "seconds": 6,
+        "heading": "One standard deviation: about 68%",
+        "line": "Two thirds of the values sit within one SD of the mean."
+      },
+      {
+        "kind": "point",
+        "seconds": 6,
+        "heading": "Two: about 95%",
+        "line": "Add a band each side and almost everything is covered."
+      },
+      {
+        "kind": "point",
+        "seconds": 5,
+        "heading": "Three: 99.7%",
+        "line": "Past three SDs, about three values in a thousand are left."
+      },
+      {
+        "kind": "example",
+        "seconds": 6,
+        "heading": "Scores: mean 70, SD 8",
+        "line": "86 is two SDs above the mean, so about 97.5% score below it."
+      },
+      {
+        "kind": "example",
+        "seconds": 6,
+        "heading": "54 is two SDs below",
+        "line": "About 2.5% of the class scores lower than that."
+      },
+      {
+        "kind": "recap",
+        "seconds": 5,
+        "heading": "Say the numbers first",
+        "line": "68, 95, 99.7, and which side of the mean you are on."
+      },
+      {
+        "kind": "recap",
+        "seconds": 5,
+        "heading": "Draw, shade, answer",
+        "line": "Curve, band, number. That is most of the marks for this topic."
+      }
+    ]
+  }
+}
