@@ -1,0 +1,36 @@
+name: build sample
+
+on:
+  push:
+    paths:
+      - "configs/**"
+      - "theme/**"
+      - "build.py"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the sample short
+        run: |
+          python3 build.py configs/68-95-99-7.json \
+            --svg-frame samples/preview-frame.svg \
+            --svg-strip samples/preview-storyboard.svg \
+            --report
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: study-reel
+          path: |
+            build/short.mp4
+            build/captions.srt
+            build/short.html
+            build/frames/*.svg
