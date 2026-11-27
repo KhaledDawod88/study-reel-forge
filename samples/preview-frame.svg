@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" role="img" aria-label="Most of statistics is one picture">
+  <rect width="1080" height="1920" fill="#0b0e13"/>
+  <rect x="0" y="0" width="1080" height="14" fill="#c2410c"/>
+  <rect x="96" y="164" width="888" height="1" fill="#232b34"/>
+  <text x="96" y="142" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="6" fill="#c2410c">STATISTICS IN 45 SECONDS</text>
+  <text x="984" y="142" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="30" letter-spacing="4" fill="#9aa3ad">01 / 08</text>
+  <text x="96" y="300" font-family="Helvetica, Arial, sans-serif" font-size="28" letter-spacing="8" fill="#9aa3ad">HOOK</text>
+  <text x="96" y="380" font-family="Georgia, serif" font-size="86" font-weight="600" fill="#f6f5f2">Most of statistics</text><text x="96" y="476" font-family="Georgia, serif" font-size="86" font-weight="600" fill="#f6f5f2">is one picture</text>
+  <text x="96" y="632" font-family="Georgia, serif" font-size="46" fill="#9aa3ad">A normal curve, three bands, and</text><text x="96" y="694" font-family="Georgia, serif" font-size="46" fill="#9aa3ad">three numbers.</text>
+  <rect x="96" y="1620" width="888" height="1" fill="#232b34"/>
+  <text x="96" y="1676" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#151a21">&#160;</text>
+  <text x="96" y="1676" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#9aa3ad">STAT 101 &#183; 00s</text>
+  <text x="984" y="1676" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="26" letter-spacing="2" fill="#9aa3ad">Khaled Dawod</text>
+  <rect x="96" y="1540" width="22" height="6" rx="3" fill="#c2410c"/><rect x="130" y="1540" width="22" height="6" rx="3" fill="#2b333d"/><rect x="164" y="1540" width="22" height="6" rx="3" fill="#2b333d"/><rect x="198" y="1540" width="22" height="6" rx="3" fill="#2b333d"/><rect x="232" y="1540" width="22" height="6" rx="3" fill="#2b333d"/><rect x="266" y="1540" width="22" height="6" rx="3" fill="#2b333d"/><rect x="300" y="1540" width="22" height="6" rx="3" fill="#2b333d"/><rect x="334" y="1540" width="22" height="6" rx="3" fill="#2b333d"/>
+</svg>
