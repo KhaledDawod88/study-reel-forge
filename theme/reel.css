@@ -1,0 +1,91 @@
+/* Study Reel Forge: the storyboard page.
+   The frames themselves are SVG and carry their own colours; this sheet only
+   lays out the review page you look at before you post. */
+
+:root {
+  --ink: #0b0e13;
+  --paper: #f7f6f2;
+  --muted: #6b7280;
+  --rule: #d9d5cd;
+  --accent: #c2410c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 18mm 16mm;
+  background: var(--paper);
+  color: #14161a;
+  font-family: Georgia, "Source Serif 4", "Times New Roman", serif;
+}
+
+header { max-width: 210mm; margin: 0 auto 12mm; }
+
+.eyebrow {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 9pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1 { font-size: 26pt; line-height: 1.12; margin: 4mm 0 3mm; font-weight: 600; }
+
+.meta {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 9pt;
+  color: var(--muted);
+  margin: 0;
+}
+
+.frames {
+  display: flex;
+  gap: 6mm;
+  overflow-x: auto;
+  padding-bottom: 6mm;
+  margin: 0 auto 12mm;
+  max-width: 210mm;
+}
+
+.frames figure { margin: 0; flex: 0 0 auto; width: 44mm; }
+.frames img {
+  width: 100%;
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+.frames figcaption {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 7pt;
+  color: var(--muted);
+  margin-top: 2mm;
+}
+
+.table { max-width: 210mm; margin: 0 auto 10mm; }
+.table h2 {
+  font-size: 12pt;
+  font-weight: 600;
+  margin: 0 0 3mm;
+}
+table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+th, td { text-align: left; padding: 2mm 2mm; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 7.5pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+}
+td:nth-child(1) { color: var(--accent); font-family: "Helvetica Neue", Arial, sans-serif; }
+
+footer {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding-top: 4mm;
+  border-top: 1px solid var(--rule);
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 7.5pt;
+  color: var(--muted);
+}
